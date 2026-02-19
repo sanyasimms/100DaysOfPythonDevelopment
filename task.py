@@ -1,0 +1,10 @@
+print("Hello world!")
+print("hello world!\nhello world!")
+print("hello"+"sanya")
+print("hello "+"sanya")
+input("What is your name?")
+print("hello"+" "+input("What is your name?"))
+#This is my first comment
+name=input("What is your name?")
+print("Hello "+name)
+print(len(name))
